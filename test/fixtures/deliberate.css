@@ -1,0 +1,12 @@
+/* On purpose this page uses one gradient, one rounded box, one uppercase label, a blurred sticky header and three
+   equal columns: each of them is fine on its own. */
+body { margin: 0; font: 19px/1.5 "Source Serif 4", Georgia, serif; background: #eef0ea; color: #14231f; }
+.bar { position: sticky; top: 0; padding: 12px 6vw; background: rgb(238 240 234 / .8); backdrop-filter: blur(8px); }
+main { padding: 8vh 6vw; }
+.stamp { text-transform: uppercase; letter-spacing: .08em; font-size: 14px; }
+h1 { font: 600 clamp(44px, 9vw, 132px)/.95 "Barlow Condensed", sans-serif; }
+.lede { max-width: 34ch; font-size: 26px; }
+.water { height: 240px; background: linear-gradient(#7fa8a0, #1d4a44); }
+.advice { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; border-top: 2px solid; }
+.notice { border: 2px solid #b3401f; border-radius: 10px; padding: 20px 24px; }
+a:hover { text-decoration-thickness: 3px; }

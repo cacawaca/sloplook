@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FlowSync</title>
+<style>
+  :root { --brand: #667eea; --brand-2: #764ba2; }
+  body { font-family: Inter, sans-serif; margin: 0; background: #0b0b1a; color: #fff; }
+  header { position: sticky; top: 0; backdrop-filter: blur(12px); }
+  .hero { position: relative; text-align: center; padding: 120px 20px; }
+  .hero h1 { font-size: 64px; }
+  .hero h1 span { background: linear-gradient(135deg, var(--brand), var(--brand-2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .blob { position: absolute; width: 400px; height: 400px; border-radius: 50%; background: #764ba2; filter: blur(80px); opacity: .4; }
+  .btn { background: linear-gradient(135deg, var(--brand), var(--brand-2)); border-radius: 12px; padding: 14px 28px; }
+  .btn:hover { transform: translateY(-2px); }
+  .eyebrow { text-transform: uppercase; letter-spacing: .1em; font-size: 12px; color: var(--brand); }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .card { background: rgba(255,255,255,.05); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,.1);
+    border-radius: 16px; padding: 32px; box-shadow: 0 8px 32px rgba(0,0,0,.2); }
+  .card:hover { transform: translateY(-8px); }
+</style>
+</head>
+<body>
+<header><nav>FlowSync</nav></header>
+<section class="hero">
+  <div class="blob"></div><div class="blob"></div>
+  <h1>Unlock the <span>power of your team</span></h1>
+  <p>FlowSync is the all-in-one platform that seamlessly connects your tools. Take your workflow to the next level.</p>
+  <a class="btn" href="#">Get started</a>
+</section>
+<section>
+  <p class="eyebrow">Features</p>
+  <h2>Everything you need to succeed</h2>
+  <div class="grid">
+    <div class="card"><div class="icon">🚀</div><h3>Lightning fast</h3><p>Built for speed, so your team never waits.</p></div>
+    <div class="card"><div class="icon">🔒</div><h3>Secure by default</h3><p>Enterprise-grade security keeps data safe.</p></div>
+    <div class="card"><div class="icon">✨</div><h3>AI powered</h3><p>Smart automation handles the busywork.</p></div>
+  </div>
+</section>
+<section>
+  <p class="eyebrow">Results</p>
+  <h2>Trusted by 10,000+ teams</h2>
+  <div class="grid">
+    <div><strong>10K+</strong><span>Active users</span></div>
+    <div><strong>99.9%</strong><span>Uptime</span></div>
+    <div><strong>24/7</strong><span>Support</span></div>
+  </div>
+</section>
+<section>
+  <p class="eyebrow">Testimonials</p>
+  <h2>Loved by teams everywhere</h2>
+  <div class="grid">
+    <div class="card"><p>"FlowSync changed how we work."</p><div>Sarah Johnson</div><div>CEO, TechCorp</div></div>
+    <div class="card"><p>"I can't imagine going back."</p><div>Michael Chen</div><div>CTO, StartupXYZ</div></div>
+    <div class="card"><p>"Best tool of the year."</p><div>Emily Rodriguez</div><div>Product Manager</div></div>
+  </div>
+</section>
+</body>
+</html>

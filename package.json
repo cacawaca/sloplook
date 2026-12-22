@@ -1,0 +1,38 @@
+{
+  "name": "sloplook",
+  "version": "0.1.0",
+  "description": "Finds what makes a page look like generic AI output: purple gradients, identical feature cards, emoji icons, filler copy. HTML, CSS, Tailwind, JSX, Vue, Svelte.",
+  "type": "module",
+  "bin": {
+    "sloplook": "bin/sloplook.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai",
+    "design",
+    "linter",
+    "ai-slop",
+    "css",
+    "tailwind",
+    "html",
+    "react",
+    "landing-page",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/sloplook.git"
+  }
+}
